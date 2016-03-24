@@ -9,9 +9,10 @@ Stealth Mode
 [Amanda Keebler](https://github.com/iamkeeb)
 
 # Introduction
-
+## The Problem
 It is difficult for the average person to sit down at their laptop and easily find startups near them and who is investing in those startups. One of these people could be the new, wide-eyed college graduate, whose dream is to work for the next best startup which can be quickly soured by the monotonous job search that ends in a role at a big tech company, doing tired and uninteresting work. Or they could be the budding entrepreneur who is in desperation of a starting point for their startup, both geographically and financially, but no clue where to begin. Sometimes, even an investor may be looking for a startup to invest in, but he can't seem to find one he really believes in. 
 
+## The Solution
 Series Z is database that provides information not just about startup businesses but also about who is investing in those businesses and where! For instance, say you use Series Z to look up a startup. On any startup's page you would find the location of the startup, how many people are following the startup, how many investors the startup has, the market they are in, a product description, company logo and URL. 
 
 Furthermore, the company page would show the investors and founders associated with the startup. As a user, you can click on those people and find out more about them, but nothing invasively personal. Series Z will provide you with information about whether they are a founder, investor or both. You will be able to see how many companies the person is involved with and has connections to, what city they are located in and even a picture and short biography. 
