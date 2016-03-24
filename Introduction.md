@@ -1,12 +1,12 @@
-# Welcome to the Wiki page for Series Z
+# Welcome to the Wiki page for Series Z ![Series Z](https://fc8326a38ccad6bbdfa3b9449cb6423d40cc004c-www.googledrive.com/host/0B6SdAYtXoGPQX2VlTEpPa0d6ZmM/images/logo-main.png) 
 ### Group Name
 Stealth Mode  
 
 ### Group Members
-Danyal Rizvi  
-Austin Thomas  
-Moiz Rizvi  
-Amanda Keebler  
+[Danyal Rizvi](https://github.com/dsrizvi)  
+[Austin Thomas](https://github.com/agt457)  
+[Moiz Rizvi](https://github.com/moizrizvi)  
+[Amanda Keebler](https://github.com/iamkeeb)
 
 # Introduction
 
