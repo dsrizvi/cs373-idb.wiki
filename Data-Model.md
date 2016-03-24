@@ -38,4 +38,7 @@ The relational model includes one additional class: the **Connection** class. Th
 The UML models contain only the classes, association, and multiplicity
 
 ## Conceptual Model
-![](http://yuml.me/ae0ff9f5.pdf)
+![](http://yuml.me/ae0ff9f5)
+
+## Relational Model
+![](http://yuml.me/1fc95bbf)
