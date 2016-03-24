@@ -1,3 +1,23 @@
 # General
+## [Rackspace](https://www.rackspace.com/en-us)
+Rackspace is a cloud based company that hosts various applications, including our own, on their platform.
+
+## [Apiary](https://apiary.io/)
+Apiary is a collaboration tool where project teams can work together to quickly design, prototype, document and test APIs. We used the tool to document the AngelList API, which is the primary source of our data.
+
+## [Slack](https://slack.com/)
+Slack is a project collaboration tool. It allows project teams to organize conversations on public and private channels, share files with the rest of their team, and can connect to other collaboration tools (Github, Apiary, etc...) to form a hub of notifications for all different tools. We used Slack as the host of all of our collaboration for this project.
+
+## [Github](https://github.com/)
+GitHub is a web-based Git repository hosting service. It offers all of the distributed revision control and source code management functionality of Git as well as adding its own features. Unlike Git, which is strictly a command-line tool, GitHub provides a Web-based graphical interface and desktop as well as mobile integration. It also provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project. Our group managed our project's backend and database files through Github.
+
+## [TravisCI](https://travis-ci.com/)
+Travis CI is a FOSS, hosted, distributed continuous integration service used to build and test software projects hosted at GitHub. It allowed our group to maintain up to date builds of our project, and to ensure that it remained functional with each addition of new code.
+
+## [yUML](http://yuml.me/)
+yUML is an online tool for creating and publishing simple UML diagrams. It allows for the free and easy drawing of diagrams, which you can then embed in media, post in forums, or use directly in personal projects. We used it to create a diagram that represented the relational model of the database used in our application.
+
+
+
 # Front End
 # Back End
