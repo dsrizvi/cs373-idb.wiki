@@ -30,3 +30,12 @@ Attributes:
 * followers: The amount of interest this Region has received based on user interactions occurring on the API source
 * num_companies: The number of Companies hosted in this Region
 * num_people: The number of People hosted in this Region 
+
+# Relational Model
+The relational model includes one additional class: the **Connection** class. The Connection class exists to facilitate the many to many relationship between the Person class and the Company class. The Connection class has a many to one relationship with both Person and Company, and thus maintains foreign keys to both classes. This allows for efficient storage and retrieval of data that would otherwise have to be stored in multiple places.
+
+# UML Models
+The UML models contain only the classes, association, and multiplicity
+
+## Conceptual Model
+![](http://yuml.me/ae0ff9f5.pdf)
