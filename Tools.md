@@ -20,6 +20,9 @@ yUML is an online tool for creating and publishing simple UML diagrams. It allow
 ## [Namecheap](https://www.namecheap.com/)
 Namecheap is a domain registrar and web hosting service that has over 3 million domain names under management. We used it to register our domain name, series-z.org
 
+## Sublime Text(https://www.sublimetext.com/)
+Sublime Text is a sophisticated text editor for code, markup and prose. Sublime Text allows for the rapid development and refactoring of code. With powerful open source plugins, Sublime is able to extend its functionality to be able to do a wide host of development tasks. We used Sublime Text as our editor.
+
 # Front End
 
 ## [Bootstrap](http://getbootstrap.com/) 
