@@ -28,7 +28,7 @@ Returns a json object containing the attributes of the given startup.
 Sample request:
 ```GET https://series-z.org/startup/<id>```
 
-
+```
             {
                 "id": "123"
                 "name": "Facebook"
