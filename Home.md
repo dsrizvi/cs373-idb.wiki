@@ -21,7 +21,7 @@ Say you use Series Z to look up a startup. On any startup's page you would find 
 ### Investor/Founder Activity
 The company page can show the investors and founders associated with the startup. As a user, you can click on those people and find out more about them, but nothing invasive or personal. Series Z will provide you with information about whether they are a founder, investor or both. You will be able to see how many companies the person is involved with and has connections to, what city they are located in and even a picture and short biography. 
 
-### Geographic Information
+### Geographical Information
 You can click on the city where that investor or founder is from and Series Z will provide you with even more information! Cities have statistics in the startup game too, such as how many startups and how many investors and founders are in that location. And you can even check out how many investors are following the location. This information offers the ability to not only view the key players in a given city of interest, but it also yields information on how active a particular city is in relation to the startup scene. The number of companies and amount of investor activity in the region yields an accurate index on the region's startup prosperity.
 
 There's so much data being presented on Series Z for you to take advantage of. Maybe you will find your dream job, or maybe you will move your startup location to the same city as Forkable. You might find your startup on Series Z one day, where that magic investor you've been waiting for will find you. Whatever category you fall into, Series Z has the information you need. 
