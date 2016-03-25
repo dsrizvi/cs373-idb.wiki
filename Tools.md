@@ -1,6 +1,4 @@
 # General
-## [Rackspace](https://www.rackspace.com/en-us)
-Rackspace is a cloud based company that hosts various applications, including our own, on their platform.
 
 ## [Apiary](https://apiary.io/)
 Apiary is a collaboration tool where project teams can work together to quickly design, prototype, document and test APIs. We used the tool to document the AngelList API, which is the primary source of our data.
@@ -42,3 +40,20 @@ Python is a widely used high-level, general-purpose, interpreted, dynamic progra
 
 ## [Flask](http://flask.pocoo.org/)
 Flask is a microframework for Python based on Werkzeug and Jinja2.  It's intended for getting started very quickly and was developed with best intentions in mind.
+
+# Infrastructure 
+
+## [Rackspace](https://www.rackspace.com/en-us)
+Rackspace is a cloud based company that hosts various applications, including our own, on their platform. 
+
+## [Carina](https://getcarina.com/)
+Carina provides a no infrastructure hosted container environment, where users no longer worry about building, managing, and updating their container environment. Carina is a hosted service that helps deploying dockers to production servers with static IP addresses using Docker Compose and Docker Swarm.
+
+## [Docker](https://www.docker.com)
+Docker containers wrap up a piece of software in a complete filesystem that contains everything it needs to run including code, runtime, system tools, system libraries. Basically, anything you can install on a server. This guarantees that it will always run the same, regardless of the environment it is running in.
+
+## [Docker Compose](https://docs.docker.com/compose/overview/)
+Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a Compose file to configure your application’s services. Then, using a single command, you create and start all the services from your configuration. Compose is great for development, testing, and staging environments, as well as CI workflows.
+
+## [Docker Swarm](https://docs.docker.com/swarm/)
+Docker Swarm is native clustering for Docker. It turns a pool of Docker hosts into a single, virtual Docker host. Because Docker Swarm serves the standard Docker API, any tool that already communicates with a Docker daemon can use Swarm to transparently scale to multiple hosts. Like other Docker projects, Docker Swarm follows the “swap, plug, and play” principle. As initial development settles, an API will develop to enable pluggable backends.
