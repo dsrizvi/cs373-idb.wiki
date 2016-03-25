@@ -21,6 +21,10 @@ yUML is an online tool for creating and publishing simple UML diagrams. It allow
 Namecheap is a domain registrar and web hosting service that has over 3 million domain names under management. We used it to register our domain name, seriesz.
 
 # Front End
+
+## [Bootstrap](http://getbootstrap.com/) 
+Bootstrap is a free and open-source collection of tools for creating websites and web applications. It contains HTML- and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. It aims to ease the development of dynamic websites and web applications. This tool allowed us to present our data, along with additional embedded media, in an organized and aesthetically pleasing way.
+
 # Back End
 
 ## [SQLAlchemy](http://www.sqlalchemy.org/)
