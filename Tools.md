@@ -26,7 +26,7 @@ Namecheap is a domain registrar and web hosting service that has over 3 million 
 Bootstrap is a free and open-source collection of tools for creating websites and web applications. It contains HTML- and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. It aims to ease the development of dynamic websites and web applications. This tool allowed us to present our data, along with additional embedded media, in an organized and aesthetically pleasing way.
 
 ## [jQuery](http://jquery.com)
-jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
+jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript. 
 
 
 # Back End
@@ -39,8 +39,3 @@ Python is a widely used high-level, general-purpose, interpreted, dynamic progra
 
 ## [Flask](http://flask.pocoo.org/)
 Flask is a microframework for Python based on Werkzeug and Jinja2.  It's intended for getting started very quickly and was developed with best intentions in mind.
-
-# Communication
-
-## [Slack](http://slack.com/)
-Slack is a team communication application providing services such as real-time messaging, archiving, and search for modern teams.
