@@ -18,12 +18,16 @@ Travis CI is a FOSS, hosted, distributed continuous integration service used to 
 yUML is an online tool for creating and publishing simple UML diagrams. It allows for the free and easy drawing of diagrams, which you can then embed in media, post in forums, or use directly in personal projects. We used it to create a diagram that represented the relational model of the database used in our application.
 
 ## [Namecheap](https://www.namecheap.com/)
-Namecheap is a domain registrar and web hosting service that has over 3 million domain names under management. We used it to register our domain name, seriesz.
+Namecheap is a domain registrar and web hosting service that has over 3 million domain names under management. We used it to register our domain name, series-z.org
 
 # Front End
 
 ## [Bootstrap](http://getbootstrap.com/) 
 Bootstrap is a free and open-source collection of tools for creating websites and web applications. It contains HTML- and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. It aims to ease the development of dynamic websites and web applications. This tool allowed us to present our data, along with additional embedded media, in an organized and aesthetically pleasing way.
+
+## [jQuery](http://jquery.com)
+jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
+
 
 # Back End
 
@@ -32,3 +36,11 @@ SQLAlchemy is the Python SQL toolkit and Object Relational Mapper that gives app
 
 ## [Python](https://www.python.org/)
 Python is a widely used high-level, general-purpose, interpreted, dynamic programming language. Its design philosophy emphasizes code readability, and its syntax allows programmers to express concepts in fewer lines of code than would be possible in languages such as C++ or Java. The language provides constructs intended to enable clear programs on both a small and large scale. It is the primary language used in our backend, and was additionally used in unit tests.
+
+## [Flask](http://flask.pocoo.org/)
+Flask is a microframework for Python based on Werkzeug and Jinja2.  It's intended for getting started very quickly and was developed with best intentions in mind.
+
+# Communication
+
+## [Slack](http://slack.com/)
+Slack is a team communication application providing services such as real-time messaging, archiving, and search for modern teams.
