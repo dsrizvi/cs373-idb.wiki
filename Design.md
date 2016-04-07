@@ -121,9 +121,3 @@ Sample request:
                 "num_people": "123"      
             }
 ```
-
-## Database Design
-
-###Scraping
-
-###Database Documentation
