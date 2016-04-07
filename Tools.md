@@ -1,8 +1,22 @@
 # Scraping Data
 We used the AngelList API as well as an opensource Python wrapper of that API in order to acquire our data. The Angellist API has endpoints for each of our key objects, Founders, Startups, and Cities, but we had to establish the relationships ourselves, a task that Python wrapper, as well as SQLAlchemy helped with greatly.
 
-## [AngelList API Python Wrapper](https://github.com/Falicon/AngelList)
-Angel is an MIT Licensed Python library to access API of Angellist. It currently supports Python 2.7 and in development. It does not use any external libraries and has extensive test coverage. We implemented the AngelAPI wrapper to allow us ease of access into the AngelList API. It improved our ability to effectively scrape data.
+## [AngelList API Python Wrapper](https://github.com/bugra/angel-list)
+Angel is an MIT Licensed Python library to access API of Angellist. It currently supports Python 2.7 and in development. It does not use any external libraries and has extensive test coverage. We implemented the AngelAPI wrapper to allow us ease of access into the AngelList API. It improved our ability to effectively scrape data. Here's an example of a call to the wrapper:
+
+In[1]
+angel.get_jobs()
+Out[1]:
+{u'jobs': [{u'angellist_url': u'https://angel.co/jobs?startup_id=357384',
+   u'created_at': u'2014-06-14T22:34:48Z',
+   u'currency_code': u'USD',
+   u'equity_cliff': u'1.0',
+   u'equity_max': u'3.0',
+   u'equity_min': u'1.0',
+   u'equity_vest': u'4.0',
+   u'id': 31006,
+   ...
+}
 
 # General
 
