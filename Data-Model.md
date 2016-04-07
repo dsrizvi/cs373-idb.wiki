@@ -1,38 +1,44 @@
 # Conceptual Data Model
-The data model is broken down into three primary entities: **Companies**, **People**, and **Regions**
+The data model is broken down into three primary entities: **Startups**, **Founders**, and **Cities**
 
-## Company
-The company class represents either a startup or VC firm
+## Startup
+The startup class represents a startup or VC firm
 
 Attributes:
 * name: The name of the company or VC firm
-* location: The Region that the company is based out of
-* follower_count: The interest generated on this company based on user interactions occurring on the API source
-* num_investors: The number of People that have invested in the company
+* location: The name of the City that the company is based out of
+* popularity: The interest generated on this company based on user interactions occurring on the API source
+* num_founders: The number of Founders that have started the company
 * market: The primary market that the company is in (i.e. what sector of business)
+* product_desc: Description of the Startup's core business model
+* company_url: A link to the Startup's website
+* logo_url: A link to the Startup logo
 
-## Person
-The person class represents either an investor or a company founder
-
-Attributes:
-* name: The name of the investor or founder
-* location: The Region that the investor or founder works in
-* investor: A boolean indicating whether or not this Person has invested in other Companies
-* founder: A boolean indication whether or not this Person has founded a Company
-* num_companies: The number of Companies that this person has invested in our founded
-
-## Region:
-The region class represents a geographical location that hosts companies and people
+## Founder
+The founder class represents a company founder
 
 Attributes:
-* name: The name of the region
-* investor_followers: The amount of interest this Region has received from investors based on interactions occurring on the API source
-* followers: The amount of interest this Region has received based on user interactions occurring on the API source
-* num_companies: The number of Companies hosted in this Region
-* num_people: The number of People hosted in this Region 
+* name: The name of the company founder
+* city_name: The name of the City that the investor or founder works in
+* angel_id: The id of the Founder, as represented by the AngelList API. Not displayed, but used for organizational purposes.
+* popularity: The interest generated on this founder based on user interactions occurring on the API source
+* image_url: URL leading to a picture of this founder
+* bio: A description of the founder's work history
+* rank: How popular this founder is in relation to other founders
+* num_startups: The number of startups this founder has founded
+
+## City:
+The city class represents a geographical location that hosts startups and founders
+
+Attributes:
+* name: The name of the city
+* investor_followers: The amount of interest this City has received from investors based on interactions occurring on the API source
+* popularity: The amount of interest this City has received based on user interactions occurring on the API source
+* num_companies: The number of Startups hosted in this City
+* num_people: The number of Founders hosted in this City
 
 # Relational Model
-The relational model includes one additional class: the **Connection** class. The Connection class exists to facilitate the many to many relationship between the Person class and the Company class. The Connection class has a many to one relationship with both Person and Company, and thus maintains foreign keys to both classes. This allows for efficient storage and retrieval of data that would otherwise have to be stored in multiple places.
+The relational model includes one additional class: the **Startup_to_founder** class. The Startup_to_founder class exists to facilitate the many to many relationship between the Founder class and the Startup class. The Startup_to_founder class has a many to one relationship with both Founder and Startup, and thus maintains foreign keys to both classes. This allows for efficient storage and retrieval of data that would otherwise have to be stored in multiple places.
 
 # UML Models
 The UML models contain only the classes, association, and multiplicity
