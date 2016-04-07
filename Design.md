@@ -1,4 +1,4 @@
-The documentation for the publicly available API.
+The documentation for the publicly available API and our database.
 
 **All of the endpoints are GET requests.**
 
@@ -121,5 +121,4 @@ Sample request:
             }
 ```
 
-
-
+## Database Design
