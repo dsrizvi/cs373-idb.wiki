@@ -122,3 +122,7 @@ Sample request:
 ```
 
 ## Database Design
+
+###Scraping
+
+###Database Documentation
