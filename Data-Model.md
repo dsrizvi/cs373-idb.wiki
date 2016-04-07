@@ -45,8 +45,8 @@ The UML models contain only the classes, association, and multiplicity
 
 ## Conceptual Model
 The concecptual model is not an exact representation of our actual database structure. We ultimately refactored the model slightly for efficiency on the backend.
-![](http://yuml.me/ae0ff9f5)
+![](http://yuml.me/f862eb0e)
 
 ## Relational Model
 This diagram shows the exact representation of our database structure, including the Connection class, that facilitates the many to many relationship between People and Company.
-![](http://yuml.me/1fc95bbf)
+![](http://yuml.me/07277599)
