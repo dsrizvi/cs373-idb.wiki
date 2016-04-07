@@ -49,4 +49,5 @@ The concecptual model is not an exact representation of our actual database stru
 
 ## Relational Model
 This diagram shows the exact representation of our database structure, including the Startup_to_founder class, that facilitates the many to many relationship between Startups and Founders.
+
 ![](http://yuml.me/07277599)
