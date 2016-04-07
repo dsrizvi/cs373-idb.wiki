@@ -3,7 +3,7 @@ We are using Rackspace to host the application. Rackspace is a dedicated and man
 
 The setup for the server goes as such:
 1. Sign up for Carina account at https://getcarina.com/
-2. Download access files, go to the directory and run '''source docker.env'''. This will populate the needed environment variables to configure docker to where it deploys the container to Carina rather than locally.
+2. Download access files, go to the directory and run ```source docker.env```. This will populate the needed environment variables to configure docker to where it deploys the container to Carina rather than locally.
 3. Build the image with ```docker-compose build``` and then deploy to Carina by running '''docker-compose up'''.
 4. Enjoy!
 
