@@ -41,6 +41,9 @@ Python is a widely used high-level, general-purpose, interpreted, dynamic progra
 ## [Flask](http://flask.pocoo.org/)
 Flask is a microframework for Python based on Werkzeug and Jinja2.  It's intended for getting started very quickly and was developed with best intentions in mind.
 
+## [Angel]
+Angel is an MIT Licensed Python library to access API of Angellist. It currently supports Python 2.7 and in development. It does not use any external libraries and has extensive test coverage.
+
 ## [SQLite](https://www.sqlite.org/docs.html)
 SQLite is an in-process library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine. SQLite paired with Flask can be used to open database connections on demand and close at the end of the request. By creating an active application context you can use SQLite to connect to the database, query, specify a schema and terminate the connection when finished. We use SQLite to create a database and test our scraper.
 
