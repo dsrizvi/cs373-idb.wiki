@@ -36,8 +36,8 @@ Sample request:
                 "id": "123"
                 "name": "Facebook"
                 "location": "Menlo Park"
-                "follower_count": "123"
-                "num_investors": "123"
+                "popularity": "123"
+                "num_founders": "123"
                 "market": "Social"
                 "product_desc": "A social network"
                 "company_url": "https://facebook.com"
@@ -45,13 +45,13 @@ Sample request:
             }
 ```
 
-##People
+##Founders
 
-### ```>/people```
+### ```>/founder```
 Returns a json object containing the list of all people.
 
 Sample request:
-```GET https://series-z.org/people```
+```GET https://series-z.org/founder```
 
 Result:
 ```       
@@ -65,32 +65,33 @@ Result:
 ```
 
 
-### ```>/people/<id>```
+### ```>/founders/<id>```
 Returns a json object containing the attributes of the given person.
 
 Sample request:
-```GET https://series-z.org/people/<id>```
+```GET https://series-z.org/founders/<id>```
 
 ```
             {
                     "id": "123"
                     "name": "Mark Zuckerburg"
-                    "location": "Menlo Park"
-                    "founder": "Yes"
-                    "investor": "Yes"
-                    "num_companies": "1"
-                    "image": "https://facebook.com/zuck"
+                    "city_name": "Menlo Park"
+                    "angel_id": "123"
+                    "popularity": 100
+                    "image_url": "https://facebook.com/zuck"
                     "bio": "A Harvard dropout"
+                    "rank": 1
+                    "num_startups": 123
             }
 ```
 
-##Locations
+##Cities
 
-### ```>/locations```
+### ```>/cities```
 Returns a json object containing the list of all locations.
 
 Sample request:
-```GET https://series-z.org/locations```
+```GET https://series-z.org/cities```
 
 Result:
 ```       
@@ -103,11 +104,11 @@ Result:
         ]
 ```
 
-### ```>/locations/<id>```
-Returns a json object containing the attributes of the given location.
+### ```>/cities/<id>```
+Returns a json object containing the attributes of the given city.
 
 Sample request:
-```GET https://series-z.org/location/<id>```
+```GET https://series-z.org/city/<id>```
 
 
 ```
@@ -115,7 +116,7 @@ Sample request:
                 "id": "123"
                 "name": "San Franscisco"
                 "investor_followers": "123"
-                "followers": "123"
+                "popularity": "123"
                 "num_companies": "123"
                 "num_people": "123"      
             }
