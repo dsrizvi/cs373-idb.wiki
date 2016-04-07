@@ -42,7 +42,10 @@ Python is a widely used high-level, general-purpose, interpreted, dynamic progra
 Flask is a microframework for Python based on Werkzeug and Jinja2.  It's intended for getting started very quickly and was developed with best intentions in mind.
 
 ## [SQLite](https://www.sqlite.org/docs.html)
-SQLite is an in-process library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine. SQLite paired with Flask can be used to open database connections on demand and close at the end of the request. By creating an active application context you can use SQLite to connect to the database, query, specify a schema and terminate the connection when finished.
+SQLite is an in-process library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine. SQLite paired with Flask can be used to open database connections on demand and close at the end of the request. By creating an active application context you can use SQLite to connect to the database, query, specify a schema and terminate the connection when finished. We use SQLite to create a database and test our scraper.
+
+##[PostgreSQL](http://www.postgresql.org/)
+PostgreSQL is a powerful, open source object-relational database system. PostgresQL architecture is reliable and has a proven reputation for data integrity and correctness. An enterprise class database, PostgreSQL provides features such as multi-version concurrency control, tablespaces, asynchronous replication, nested transactions (save points), write ahead logging for fault tolerance, among many others. It's high scalability and ability to manage large quantities of data is what makes it useful for our project.
 
 # Infrastructure 
 
@@ -60,4 +63,3 @@ Compose is a tool for defining and running multi-container Docker applications. 
 
 ## [Docker Swarm](https://docs.docker.com/swarm/)
 Docker Swarm is native clustering for Docker. It turns a pool of Docker hosts into a single, virtual Docker host. Because Docker Swarm serves the standard Docker API, any tool that already communicates with a Docker daemon can use Swarm to transparently scale to multiple hosts. Like other Docker projects, Docker Swarm follows the “swap, plug, and play” principle. As initial development settles, an API will develop to enable pluggable backends.
-
