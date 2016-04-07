@@ -1,3 +1,9 @@
+# Scraping Data
+We used the AngelList API as well as an opensource Python wrapper of that API in order to acquire our data. The Angellist API has endpoints for each of our key objects, Founders, Startups, and Cities, but we had to establish the relationships ourselves, a task that Python wrapper, as well as SQLAlchemy helped with greatly.
+
+## [AngelList API Python Wrapper](https://github.com/Falicon/AngelList)
+Angel is an MIT Licensed Python library to access API of Angellist. It currently supports Python 2.7 and in development. It does not use any external libraries and has extensive test coverage. We implemented the AngelAPI wrapper to allow us ease of access into the AngelList API. It improved our ability to effectively scrape data.
+
 # General
 
 ## [Apiary](https://apiary.io/)
@@ -40,9 +46,6 @@ Python is a widely used high-level, general-purpose, interpreted, dynamic progra
 
 ## [Flask](http://flask.pocoo.org/)
 Flask is a microframework for Python based on Werkzeug and Jinja2.  It's intended for getting started very quickly and was developed with best intentions in mind.
-
-## [Angel]
-Angel is an MIT Licensed Python library to access API of Angellist. It currently supports Python 2.7 and in development. It does not use any external libraries and has extensive test coverage.
 
 ## [SQLite](https://www.sqlite.org/docs.html)
 SQLite is an in-process library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine. SQLite paired with Flask can be used to open database connections on demand and close at the end of the request. By creating an active application context you can use SQLite to connect to the database, query, specify a schema and terminate the connection when finished. We use SQLite to create a database and test our scraper.
