@@ -3,7 +3,7 @@ We used the AngelList API as well as an opensource Python wrapper of that API in
 
 ## [AngelList API Python Wrapper](https://github.com/bugra/angel-list)
 Angel is an MIT Licensed Python library to access API of Angellist. It currently supports Python 2.7 and in development. It does not use any external libraries and has extensive test coverage. We implemented the AngelAPI wrapper to allow us ease of access into the AngelList API. It improved our ability to effectively scrape data. Here's an example of a call to the wrapper:
-
+```
 In[1]
 angel.get_jobs()
 Out[1]:
@@ -17,7 +17,7 @@ Out[1]:
    u'id': 31006,
    ...
 }
-
+```
 # General
 
 ## [Apiary](https://apiary.io/)
