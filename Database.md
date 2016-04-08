@@ -63,10 +63,10 @@ In order to form a valid SQLAlchemy relationship, one must include the foreignke
 ***One-to-Many
 One-to-Many relationships, such as the relationship between City and Startup and City and Founder, require a foreign key in the object that constitutes the "Many" part of the One-to-Many relationship (in this case, in Startup and Founder). Each object involved in the relationship must also contain the relationship() directive.
 The foreignkey declaration looks like:
-'''
+```
 city_id = Column(Integer, ForeignKey('cities.id'))
-'''
+```
 And the relationship() directive looks like:
-'''
+```
 city = relationship("City", back_populates="founders")
-'''
+``
