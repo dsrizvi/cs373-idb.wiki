@@ -53,4 +53,20 @@ This diagram shows the exact representation of our database structure, including
 ![](http://yuml.me/07277599)
 
 #SQLAlchemy
-SQLAlchemy was the tool we used to create, populate, and query data from our database.
+SQLAlchemy was the tool we used to create, populate, and query data from our database. It provides a full suite of well known enterprise-level persistence patterns, designed for efficient and high-performing database access, adapted into a simple and Pythonic domain language
+
+**Creating Tables
+Tables are created in SQLAlchemy by defining python objects using a particular syntax. Classes mapped using the Declarative system are defined in terms of a base class which maintains a catalog of classes and tables relative to that base - this is known as the declarative base class. A class using Declarative at a minimum needs a __tablename__ attribute, and at least one Column which is part of a primary key.
+
+**Forming Relationships
+In order to form a valid SQLAlchemy relationship, one must include the foreignkey construct, as the relationship() directive
+***One-to-Many
+One-to-Many relationships, such as the relationship between City and Startup and City and Founder, require a foreign key in the object that constitutes the "Many" part of the One-to-Many relationship (in this case, in Startup and Founder). Each object involved in the relationship must also contain the relationship() directive.
+The foreignkey declaration looks like:
+'''
+city_id = Column(Integer, ForeignKey('cities.id'))
+'''
+And the relationship() directive looks like:
+'''
+city = relationship("City", back_populates="founders")
+'''
