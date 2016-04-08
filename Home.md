@@ -1,4 +1,4 @@
-# Welcome to the Wiki page for Series Z ![Series Z](https://fc8326a38ccad6bbdfa3b9449cb6423d40cc004c-www.googledrive.com/host/0B6SdAYtXoGPQX2VlTEpPa0d6ZmM/images/logo-main.png) 
+# Welcome to the Wiki page for Series Z ![Series Z](![SeriesZ](https://docs.google.com/document/d/12vgfXPqsoIgbJ1J7rit5_G2VHz2JrurRSa9KUdoDmKg/edit)) 
 ### Group Name
 Stealth Mode  
 
