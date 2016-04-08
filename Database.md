@@ -57,7 +57,19 @@ SQLAlchemy was the tool we used to create, populate, and query data from our dat
 
 ## Creating Tables
 Tables are created in SQLAlchemy by defining python objects using a particular syntax. Classes mapped using the Declarative system are defined in terms of a base class which maintains a catalog of classes and tables relative to that base - this is known as the declarative base class. A class using Declarative at a minimum needs a __tablename__ attribute, and at least one Column which is part of a primary key.
+'''
+class City(Base):
+    __tablename__ = 'cities'
 
+    #City attributes
+    id = Column(Integer, primary_key=True)
+    name = Column(String, nullable=False)
+    investor_followers = Column(Integer, nullable=False)
+    popularity = Column(Integer, nullable=False)
+    num_companies = Column(Integer, nullable=False)
+    num_people = Column(Integer, nullable=False)
+...
+'''
 ## Forming Relationships
 In order to form a valid SQLAlchemy relationship, one must include the foreignkey construct, as the relationship() directive
 ### One-to-Many
@@ -70,3 +82,15 @@ And the relationship() directive looks like:
 ```
 city = relationship("City", back_populates="founders")
 ```
+relationship(), tells the Object Relational Model that the startup class itself should be linked to the city class, using the attribute Startup.city.relationship() uses the foreign key relationships between the two tables to determine the nature of this linkage, determining that Startup.city will be one to many.
+
+Note also the "back_populates" attribute, which is assigned to refer to the complementary attribute names. By doing so, each relationship() can make intelligent decision about the same relationship as expressed in reverse.
+
+### Many-to-Many
+Startups and Founders constitute a many to many relationship. To build such a relationship, we must have an association class, called "startup_to_founder" in our database, that manages foreign keys to both Startups and Founders. Startup_to_founder actually creates a many to one relationship between itself and Startups and also itself and Founders. By doing so, it can create a row for every link between a Startup and Founder and effectively manage the many to many relationship between them.
+```
+startup_to_founder = Table("startup_to_founder", Base.metadata,
+    Column("startup_id", Integer, ForeignKey("startups.id"), primary_key=True),
+    Column("founder_id", Integer, ForeignKey("founders.id"), primary_key=True)
+)
+``` 
