@@ -94,3 +94,4 @@ startup_to_founder = Table("startup_to_founder", Base.metadata,
     Column("founder_id", Integer, ForeignKey("founders.id"), primary_key=True)
 )
 ``` 
+## Querying
