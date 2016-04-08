@@ -1,4 +1,4 @@
-# Welcome to the Wiki page for Series Z (![SeriesZ](https://docs.google.com/document/d/12vgfXPqsoIgbJ1J7rit5_G2VHz2JrurRSa9KUdoDmKg/edit)) 
+# Welcome to the Wiki page for Series Z ![SeriesZ](https://docs.google.com/document/d/12vgfXPqsoIgbJ1J7rit5_G2VHz2JrurRSa9KUdoDmKg/edit) 
 ### Group Name
 Stealth Mode  
 
