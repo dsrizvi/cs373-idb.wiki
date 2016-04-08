@@ -1,6 +1,7 @@
 ##Rackspace
 We are using Rackspace to host the application. Rackspace is a dedicated and managed cloud computing service based in San Antonio, Texas. 
 
+##Setup
 The setup for the server goes as such:
 
 1. Sign up for Carina account at https://getcarina.com/
