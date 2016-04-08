@@ -1,5 +1,4 @@
-# Welcome to the Wiki page for Series Z 
-<img src="https://github.com/dsrizvi/cs373-idb/blob/master/logo.png" height = "10" width = "10"> 
+# Welcome to the Wiki page for Series Z <img src="https://github.com/dsrizvi/cs373-idb/blob/master/logo.png" height = "50" width = "50"> 
 ### Group Name
 Stealth Mode  
 
