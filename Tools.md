@@ -51,8 +51,8 @@ jQuery is a fast, small, and feature-rich JavaScript library. It makes things li
 
 
 # Back End
-## 
-Vim is a highly configurable text editor built to enable efficient text editing. It is an improved version of the vi editor distributed with most UNIX systems.Vim is often called a "programmer's editor," and so useful for programming that many consider it an entire IDE. It's not just for programmers, though. Vim is perfect for all kinds of text editing, from composing email to editing configuration files. We used Vim for the creation and editing of much of our code base.
+## [Vim](http://www.vim.org/about.php) 
+is a highly configurable text editor built to enable efficient text editing. It is an improved version of the vi editor distributed with most UNIX systems.Vim is often called a "programmer's editor," and so useful for programming that many consider it an entire IDE. It's not just for programmers, though. Vim is perfect for all kinds of text editing, from composing email to editing configuration files. We used Vim for the creation and editing of much of our code base.
 
 ## [SQLAlchemy](http://www.sqlalchemy.org/)
 SQLAlchemy is the Python SQL toolkit and Object Relational Mapper that gives application developers the full power and flexibility of SQL. It provides a full suite of well known enterprise-level persistence patterns, designed for efficient and high-performing database access, adapted into a simple and Pythonic domain language. We used it to populate and manage our database.
