@@ -83,3 +83,9 @@ Compose is a tool for defining and running multi-container Docker applications. 
 
 ## [Docker Swarm](https://docs.docker.com/swarm/)
 Docker Swarm is native clustering for Docker. It turns a pool of Docker hosts into a single, virtual Docker host. Because Docker Swarm serves the standard Docker API, any tool that already communicates with a Docker daemon can use Swarm to transparently scale to multiple hosts. Like other Docker projects, Docker Swarm follows the “swap, plug, and play” principle. As initial development settles, an API will develop to enable pluggable backends.
+
+## [Docker Machine](https://docs.docker.com/machine/overview/)
+Docker Machine is a tool that lets you install Docker Engine on virtual hosts, and manage the hosts with docker-machine commands. You can use Machine to create Docker hosts on your local Mac or Windows box, on your company network, in your data center, or on cloud providers like AWS or Digital Ocean. Overall, you can use Docker Machine to:
+1. Install and run Docker on Mac or Windows
+2. Provision and manage multiple remote Docker hosts
+3. Provision Swarm clusters
