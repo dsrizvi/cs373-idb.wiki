@@ -1,8 +1,8 @@
-The documentation for the publicly available API and our database.
-
-**All of the endpoints are GET requests.**
+## Search
+The search capability simply utilizes SQLAlchemy's query API. Our search page displays the search results broken down by entity. For example, if you search for Uber then you'll get all the data associated with Uber--the founder, the city, and the startup. This way, the searches are contextualized, allowing the user to easily discover all the information we have available for a given search term. SQLAlchemy's powerful ORM model makes easy it contextualize the search because it gives us a simple way to search for all related attributes of a model.
 
 ## API Design
+**All of the endpoints are GET requests.**
 The API is based on the RESTful design paradigm. A RESTful API breaks down a transaction to create a series of small modules, each of which addresses a particular underlying part of the transaction. This modularity provides developers with a lot of flexibility but can also be challenging for developers to design from scratch. REST'S decoupled architecture, and lighter weight communications between producer and consumer, make REST a popular building style for cloud-based APIs
 
 ### Base url: ```series-z.org/api```
