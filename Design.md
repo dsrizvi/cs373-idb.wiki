@@ -5,7 +5,7 @@ The documentation for the publicly available API and our database.
 ## API Design
 The API is based on the RESTful design paradigm. A RESTful API breaks down a transaction to create a series of small modules, each of which addresses a particular underlying part of the transaction. This modularity provides developers with a lot of flexibility but can also be challenging for developers to design from scratch. REST'S decoupled architecture, and lighter weight communications between producer and consumer, make REST a popular building style for cloud-based APIs
 
-Base url: series-z.xyz/api
+### Base url: ```series-z.org/api```
 
 ##Startups
 
