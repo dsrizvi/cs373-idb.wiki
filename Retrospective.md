@@ -1,4 +1,3 @@
-##Lessons leanred
 ###Design
 Designing a clean, attractive, and easy to use website was difficult. We came to the final design by examining 50+ websites and templates. We prototyped 3 different designs before settling on the current one. We incorporated modern Flat design principles for the aesthetics, while also making sure to keep the site as usable as possible. The most challenging part of design was to ensure user-friendliness while also retaining crisp aesthetics.
 
